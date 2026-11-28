@@ -10,7 +10,39 @@ int main(){
     return 0;
 }
 
-C++ এ গাণিতিক হিসাব-নিকাশ করার জন্য Arithmetic Operators (গাণিতিক অপারেটর) ব্যবহৃত হয়। এগুলো যোগ (+), বিয়োগ (-), গুণ (*), ভাগ (/), এবং ভাগশেষ (%) নির্ধারণে ব্যবহৃত হয়। 
+
+
+
+#include <iostream>
+
+int main() {
+    int a = 10, b = 3;
+    std::cout << "Addition = " << a + b << "\n";
+    std::cout << "Subtraction = " << a - b << "\n";
+    std::cout << "Multiplication = " << a * b << "\n";
+    std::cout << "Division = " << a / b << "\n";
+    std::cout << "Modulus = " << a % b << "\n";
+    return 0;
+}
+
+Addition = 13
+Subtraction = 7
+Multiplication = 30
+Division = 3
+Modulus = 1
+
+
+
+
+
+
+
+
+
+C++ এ গাণিতিক হিসাব-নিকাশ করার জন্য Arithmetic Operators (গাণিতিক অপারেটর) ব্যবহৃত হয়। 
+এগুলো যোগ (+), বিয়োগ (-), গুণ (*), ভাগ (/), এবং ভাগশেষ (%) নির্ধারণে ব্যবহৃত হয়। 
+
+
 এগুলো প্রধানত দুটি ভেরিয়েবলের ওপর কাজ করে (Binary Operators)
 
 যোগ (+): দুটি সংখ্যার যোগফল নির্ণয় করে। যেমন: (10 + 5 = 15).
@@ -35,6 +67,21 @@ int main() {
 
 
 #include <iostream>
+
+int main() {
+    int a = 10, b = 5;
+    int sum = a + b;
+
+    std::cout << "Sum = " << sum << "\n";
+    return 0;
+}
+
+
+
+
+
+
+#include <iostream>
 using namespace std;
 int main() {
     int a = 10, b = 5;
@@ -43,6 +90,19 @@ int main() {
     cout << "Subtraction = " << sub;
     return 0;
 }
+
+#include <iostream>
+
+int main() {
+    int a = 10, b = 5;
+    int sub = a - b;
+
+    std::cout << "Subtraction = " << sub << "\n";
+    return 0;
+}
+
+
+
 
 
 #include <iostream>
@@ -55,6 +115,19 @@ int main() {
     return 0;
 }
 
+#include <iostream>
+
+int main() {
+    int a = 10, b = 5;
+    int mul = a * b;
+
+    std::cout << "Multiplication = " << mul << "\n";
+    return 0;
+}
+
+
+
+
 
 #include <iostream>
 using namespace std;
@@ -65,6 +138,19 @@ int main() {
     cout << "Division = " << div;
     return 0;
 }
+
+#include <iostream>
+
+int main() {
+    int a = 10, b = 5;
+    int div = a / b;
+
+    std::cout << "Division = " << div << "\n";
+    return 0;
+}
+
+
+
 
 
 #include <iostream>
@@ -77,4 +163,32 @@ int main() {
     return 0;
 }
 
+#include <iostream>
+
+int main() {
+    int a = 10, b = 3;
+    int mod = a % b;
+
+    std::cout << "Modulus = " << mod << "\n";
+    return 0;
+}
+
 % → শুধু integer এর জন্য কাজ করে
+
+
+
+C এবং C++ উভয় ভাষাতেই % (Modulus / Remainder) অপারেটর শুধু Integer অপারেন্ডের জন্য কাজ করে।
+
+
+C এবং C++-এ %-এর নিয়ম
+    
+দুটি অপারেন্ডই int (বা অন্যান্য integer টাইপ) হলে: ঠিকভাবে কাজ করে এবং ভাগশেষ দেয়। যেমন: 10 % 3 → 1।
+
+যেকোনো একটি অপারেন্ড float বা double হলে: C এবং C++ দুটোতেই Compilation Error আসবে (যেমন: invalid operands to binary % (have 'double' and 'int'))।
+
+
+দশমিক সংখ্যার ভাগশেষ লাগলে?
+    
+C ভাষায়: <math.h> হেডার যুক্ত করে fmod(10.5, 3) ব্যবহার করতে হয়।
+
+C++ ভাষায়: <cmath> হেডার যুক্ত করে std::fmod(10.5, 3) ব্যবহার করতে হয়।
