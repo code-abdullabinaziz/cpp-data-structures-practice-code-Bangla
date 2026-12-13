@@ -192,3 +192,37 @@ C এবং C++-এ %-এর নিয়ম
 C ভাষায়: <math.h> হেডার যুক্ত করে fmod(10.5, 3) ব্যবহার করতে হয়।
 
 C++ ভাষায়: <cmath> হেডার যুক্ত করে std::fmod(10.5, 3) ব্যবহার করতে হয়।
+
+
+
+
+#include <iostream>
+int main(){
+ int mangoPrice = 40;
+ int applePrice = 20;
+ std::cout<< "Mango-Price = " <<mangoPrice <<" Apple-Price = " <<applePrice <<" Addition is: " <<mangoPrice + applePrice <<"\n";
+ 
+ std::cout<< "Mango-Price = " <<mangoPrice <<" Apple-Price = " <<applePrice <<" Subtraction is: " <<mangoPrice - applePrice <<"\n";
+
+  std::cout<< "Mango-Price = " <<mangoPrice <<" Apple-Price = " <<applePrice <<" Multiplication is: " <<mangoPrice * applePrice <<"\n";
+
+  std::cout<< "Mango-Price = " <<mangoPrice <<" Apple-Price = " <<applePrice <<" Division is: " <<mangoPrice / applePrice <<"\n";
+
+  std::cout<< "Mango-Price = " <<mangoPrice <<" Apple-Price = " <<applePrice <<" Modulus is: " <<mangoPrice % applePrice <<"\n";
+  return 0;
+}
+
+
+
+#include <iostream>
+int main() {
+    int mango_price = 40;
+    int apple_price = 20;
+
+    std::cout << "Mango = " << mango_price << ", Apple = " << apple_price << " | Sum = " << (mango_price + apple_price) << '\n';
+    std::cout << "Mango = " << mango_price << ", Apple = " << apple_price << " | Difference = " << (mango_price - apple_price) << '\n';
+    std::cout << "Mango = " << mango_price << ", Apple = " << apple_price << " | Product = " << (mango_price * apple_price) << '\n';
+    std::cout << "Mango = " << mango_price << ", Apple = " << apple_price << " | Quotient = " << (mango_price / apple_price) << '\n';
+    std::cout << "Mango = " << mango_price << ", Apple = " << apple_price << " | Remainder = " << (mango_price % apple_price) << '\n';
+    return 0;
+}
