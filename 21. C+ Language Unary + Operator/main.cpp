@@ -34,6 +34,22 @@ int main() {
 }
 
 
+#include <iostream>
+
+int main() {
+    int a = 10;
+    int b = -20;
+
+    int result1 = +a; // a এর মান 10-ই থাকবে
+    int result2 = +b; // b এর মান -20-ই থাকবে (পরিবর্তন হবে না)
+
+    std::cout << "Value of result1: " << result1 << "\n";
+    std::cout << "Value of result2: " << result2 << "\n";
+
+    return 0;
+}
+
+
 
 
 #include <iostream>
@@ -51,6 +67,14 @@ int main() {
     return 0;
 }
 
+
+
+
+int a = 10;
+int b = -20;
+
+int result1 = +a; // a এর মান 10-ই থাকবে
+int result2 = +b; // b এর মান -20-ই থাকবে (পরিবর্তন হবে না)
 
 
 
@@ -73,6 +97,26 @@ int main() {
 
     return 0;
 }
+
+
+#include <iostream>
+#include <typeinfo> // টাইপ চেক করার জন্য
+
+int main() {
+    char x = 'A';
+
+    std::cout << "Size of x: " << sizeof(x) << " byte\n";      // output: 1
+    std::cout << "Size of +x: " << sizeof(+x) << " bytes\n";  // output: 4
+    
+    // মান কিন্তু একই আছে, শুধু টাইপ বদলে গেছে
+    std::cout << "Value of x: " << x << "\n";    // দেখাবে: A
+    std::cout << "Value of +x: " << +x << "\n";  // দেখাবে: 65 (যেহেতু int হয়ে গেছে)
+
+    return 0;
+}
+
+
+
 
 
 #include <iostream>
